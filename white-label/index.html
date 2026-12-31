@@ -191,6 +191,35 @@ section{position:relative}
 .svc-media img{position:absolute;inset:-12% 0;width:100%;height:124%;object-fit:cover;will-change:transform}
 .svc-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--surface) 0%,rgba(22,22,22,0) 30%)}
 
+/* ---------- page film ---------- */
+.reel{overflow:hidden}
+.reel .wrap{position:relative;display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(40px,7vw,120px);align-items:center}
+.reel.flip .wrap{grid-template-columns:1fr 1.25fr}
+.reel.flip .reel-stage{order:-1}
+.reel-copy h2{margin:24px 0 28px;font-weight:900;font-variation-settings:"wdth" 118;font-size:clamp(40px,6.4vw,104px);line-height:.9;letter-spacing:-.03em;text-transform:uppercase}
+.reel-copy>p{margin:0 0 34px;max-width:480px;color:var(--muted);font-size:18px}
+.reel-list{list-style:none;margin:0 0 36px;padding:0;max-width:560px;display:grid;grid-template-columns:1fr 1fr;column-gap:28px}
+.reel-list button{position:relative;width:100%;padding:15px 0 16px;border:0;border-top:1px solid var(--line);background:none;color:var(--muted);font:700 clamp(17px,1.5vw,21px)/1.2 var(--display);text-align:left;cursor:pointer;transition:color .25s var(--ease)}
+.reel-list button::before{content:"";position:absolute;left:0;top:-1px;width:100%;height:3px;background:var(--orange);transform:scaleX(var(--p,0));transform-origin:0 50%}
+.reel-list button:hover,.reel-list .on button{color:var(--text)}
+.reel-stage{position:relative;isolation:isolate;justify-self:center;width:min(100%,390px)}
+.reel-stage::before{content:"";position:absolute;inset:0;background:var(--orange);transform:translate(26px,26px) rotate(6deg);transition:transform .7s var(--ease)}
+.reel-kj{position:absolute;z-index:-1;right:-46%;top:-6%;font-size:clamp(190px,23vw,360px);font-weight:900;line-height:.95;writing-mode:vertical-rl;color:#1d1d1d;pointer-events:none;user-select:none}
+.reel.flip .reel-kj{right:auto;left:-46%}
+.reel-frame{position:relative;aspect-ratio:9/16;overflow:hidden;background:#0b0b0b;transform:rotate(-3deg);transition:transform .7s var(--ease)}
+.reel.flip .reel-frame{transform:rotate(3deg)}
+.reel.flip .reel-stage::before{transform:translate(-26px,26px) rotate(-6deg)}
+.reel .reel-stage.loud .reel-frame{transform:none}
+.reel .reel-stage.loud::before{transform:translate(14px,14px)}
+.reel-frame video{display:block;width:100%;height:100%;object-fit:cover;cursor:pointer}
+.reel-ctl{position:absolute;left:14px;right:14px;bottom:14px;display:flex;gap:8px;justify-content:space-between}
+.reel-ctl button{box-shadow:0 0 0 2px #fff;height:48px;padding:0 20px;border:0;border-radius:2px;background:#0b0b0b;color:#fff;font:700 15px/1 var(--display);cursor:pointer;transition:background .25s,color .25s}
+.reel-ctl button:hover{background:#fff;color:#0b0b0b}
+.reel-ctl .snd{background:#fff;color:#0b0b0b;box-shadow:0 0 0 2px #0b0b0b}.reel-ctl .snd:hover{background:#0b0b0b;color:#fff}
+.reel button:focus-visible{outline:2px solid var(--orange-hi);outline-offset:3px}
+@media (max-width:980px){.reel .wrap,.reel.flip .wrap{grid-template-columns:1fr 300px;gap:48px}.reel.flip .wrap{grid-template-columns:300px 1fr}.reel-list{grid-template-columns:1fr}}
+@media (max-width:720px){.reel .wrap,.reel.flip .wrap{grid-template-columns:minmax(0,1fr);gap:56px}.reel.flip .reel-stage{order:0}.reel-stage{width:min(74vw,290px)}.reel-list{grid-template-columns:1fr 1fr;column-gap:20px}}
+
 /* ---------- free first project + monthly plans ---------- */
 .free{display:grid;grid-template-columns:1.25fr 1fr;background:var(--orange);color:#0b0b0b}
 .free-main{padding:clamp(28px,4.4vw,72px)}
@@ -567,6 +596,25 @@ html.lenis,html.lenis body{height:auto}
         <div class="layer agency" data-fade><div><span class="mono o">Owns the relationship</span><h3>Your agency</h3><p>Your logo, your inbox, your invoice, your margin.</p></div><span class="tag">On stage</span></div>
         <div class="stack-arrow" data-fade>Specs, access &amp; feedback</div>
         <div class="layer kaizen" data-fade><span class="glass" aria-hidden="true"></span><div><span class="mono">Does the work</span><h3>Kaizen</h3><p>Design, build, campaigns and reports, unbranded or in yours.</p></div><span class="tag">Behind the glass</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reel sec flip" id="film" aria-label="A 30-second film about Kaizen for agencies" style="padding-top:0">
+    <div class="wrap">
+      <div class="reel-copy">
+        <span class="eyebrow mono">The 30-second version</span>
+        <h2 data-reveal-lines><span class="reveal-line"><span>Your bench</span></span><span class="reveal-line"><span class="o">in action</span></span></h2>
+        <p data-fade>Six services, all under your name. Pick one to jump to it.</p>
+        <ul class="reel-list" data-fade><li data-at="6.67"><button type="button">Websites</button></li><li data-at="8.33"><button type="button">Paid social</button></li><li data-at="10.0"><button type="button">SEO</button></li><li data-at="11.67"><button type="button">Automation</button></li><li data-at="13.33"><button type="button">Email</button></li><li data-at="15.0"><button type="button">Reporting</button></li></ul>
+        <a class="btn btn-ghost" href="#free" data-fade>Get one job done, free <span class="arr">↗</span></a>
+      </div>
+      <div class="reel-stage">
+        <span class="reel-kj jp" aria-hidden="true">黒子</span>
+        <div class="reel-frame">
+          <video muted loop playsinline preload="none" width="720" height="1280" poster="../assets/video/kaizen-agencies.webp" src="../assets/video/kaizen-agencies.mp4" aria-label="A 30-second film about Kaizen for agencies. The spoken lines also appear on screen."></video>
+          <div class="reel-ctl"><button type="button" class="snd">Sound on</button><button type="button" class="pp">Play</button></div>
+        </div>
       </div>
     </div>
   </section>

@@ -46,6 +46,46 @@
     words = words.concat($$('.w', p));
   });
 
+  /* ---------- page film: plays muted while on screen, services light up in time ---------- */
+  $$('.reel').forEach(function (sec) {
+    var v = $('video', sec), stage = $('.reel-stage', sec), snd = $('.snd', sec), pp = $('.pp', sec), items = $$('.reel-list li', sec);
+    var conn = navigator.connection || {}, auto = !RM && !conn.saveData, held = false, resume = false;
+    var starts = items.map(function (li) { return +li.dataset.at; }), step = starts[1] - starts[0];
+    function labels() {
+      pp.textContent = v.paused ? 'Play' : 'Pause';
+      snd.textContent = v.muted ? 'Sound on' : 'Sound off';
+      stage.classList.toggle('loud', !v.muted && !v.paused);
+    }
+    function play() { var p = v.play(); if (p && p.catch) p.catch(labels); }
+    function paint() {
+      var t = v.currentTime;
+      items.forEach(function (li, i) {
+        var u = (t - starts[i]) / step;
+        li.classList.toggle('on', u >= 0 && u < 1);
+        li.style.setProperty('--p', clamp(u, 0, 1).toFixed(3));
+      });
+      if (!v.paused) requestAnimationFrame(paint);
+    }
+    function toggle() { held = !v.paused; if (held) v.pause(); else play(); }
+    v.addEventListener('play', function () { labels(); requestAnimationFrame(paint); });
+    v.addEventListener('pause', labels);
+    v.addEventListener('volumechange', labels);
+    v.addEventListener('seeked', paint);
+    v.addEventListener('click', toggle);
+    pp.addEventListener('click', toggle);
+    snd.addEventListener('click', function () {
+      if (v.muted) { v.currentTime = 0; v.muted = false; held = false; play(); } else v.muted = true;
+    });
+    items.forEach(function (li, i) {
+      $('button', li).addEventListener('click', function () { held = false; v.currentTime = starts[i] + 0.02; play(); });
+    });
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) {
+      if (!es[es.length - 1].isIntersecting) { if (!v.paused) { resume = true; v.pause(); } }
+      else if ((auto || resume) && !held) { resume = false; play(); }
+    }, { threshold: 0.35 }).observe(stage);
+    labels();
+  });
+
   /* ---------- reduced motion / no anime: show everything, stop ---------- */
   if (RM || !hasAnime) {
     doc.classList.remove('anim', 'intro-on');
