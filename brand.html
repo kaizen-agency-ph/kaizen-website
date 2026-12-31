@@ -6,7 +6,9 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 
-  gtag('config', 'G-X19KTSHZ13');
+  // visitors can switch analytics off on /privacy/
+  try{if(localStorage.getItem('kz-no-ga')==='1')window['ga-disable-G-X19KTSHZ13']=true}catch(e){}
+  gtag('config', 'G-X19KTSHZ13', {allow_google_signals:false, allow_ad_personalization_signals:false});
 </script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kaizen Brand Sheet</title>
 <link rel="icon" href="assets/logo/mark-ink.svg" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
