@@ -12,16 +12,16 @@
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kaizen — Web & Automation Studio</title>
-<meta name="description" content="Kaizen designs, builds and keeps improving websites and automations for founders and service businesses.">
+<title>Kaizen: Your Entire Digital Marketing Team</title>
+<meta name="description" content="Paid social, SEO, email, automation, websites and reporting for founders and service businesses. One team, one point of contact.">
 <meta name="theme-color" content="#0b0b0b">
 <link rel="icon" href="assets/logo/mark-ink.svg" type="image/svg+xml">
 <link rel="canonical" href="https://kaizenagency.online/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kaizenagency.online/">
 <meta property="og:site_name" content="Kaizen">
-<meta property="og:title" content="Kaizen — Web & Automation Studio">
-<meta property="og:description" content="Websites and automations, built sharp and improved forever.">
+<meta property="og:title" content="Kaizen: Your Entire Digital Marketing Team">
+<meta property="og:description" content="Paid social, SEO, email, automation, websites and reporting. One team, working with your business.">
 <meta property="og:image" content="https://kaizenagency.online/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -185,6 +185,57 @@ section{position:relative}
 .svc-media{position:relative;overflow:hidden;background:#000}
 .svc-media img{position:absolute;inset:-12% 0;width:100%;height:124%;object-fit:cover;will-change:transform}
 .svc-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--surface) 0%,rgba(22,22,22,0) 30%)}
+
+/* ---------- free first project + monthly plans ---------- */
+.free{display:grid;grid-template-columns:1.25fr 1fr;background:var(--orange);color:#0b0b0b}
+.free-main{padding:clamp(28px,4.4vw,72px)}
+.free h2{margin:0 0 24px;font-weight:900;font-variation-settings:"wdth" 118;font-size:clamp(38px,5.4vw,86px);line-height:.92;letter-spacing:-.03em;text-transform:uppercase}
+.free-main>p{margin:0 0 32px;max-width:560px;font-size:19px;line-height:1.5}
+.free .btn-primary{background:#0b0b0b;color:#fff}.free .btn-primary:hover{color:#0b0b0b}
+.free .limit{margin:20px 0 0;font-size:15px}
+.free-side{background:#0b0b0b;color:var(--text);margin:clamp(10px,1vw,16px);padding:clamp(26px,3vw,48px);display:flex;flex-direction:column;justify-content:space-between;gap:36px}
+.free-side h3{margin:0 0 16px;font-size:22px;font-weight:800;font-variation-settings:"wdth" 110}
+.free-side ul,.plan ul{list-style:none;margin:0;padding:0}
+.free-side li,.plan li{padding:12px 0;border-top:1px solid var(--line);font-size:16px}
+.free-side p{margin:0;color:var(--muted);font-size:16px}
+.plans{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(14px,1.5vw,22px)}
+.plan{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line-soft);padding:clamp(26px,3vw,48px)}
+.plan h3{margin:0;font-size:24px;font-weight:800;font-variation-settings:"wdth" 110}
+.plan .for{margin:6px 0 26px;color:var(--muted)}
+.plan .price{margin:0 0 26px;font-weight:900;font-variation-settings:"wdth" 118;font-size:clamp(50px,6vw,92px);line-height:.95;letter-spacing:-.03em}
+.plan .price small{font-size:17px;font-weight:500;font-variation-settings:"wdth" 100;letter-spacing:0;color:var(--muted)}
+.plan .terms{margin:auto 0 0;padding-top:24px;color:var(--muted);font-size:15px}
+.plan.one{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(24px,4vw,72px)}
+.plans-note{margin:26px 0 0;color:var(--muted);max-width:720px}
+.word{display:grid;grid-template-columns:1fr 2fr;gap:40px;padding-top:0}
+.word blockquote{margin:0;font-size:clamp(20px,1.9vw,28px);line-height:1.45;font-weight:500}
+.word cite{display:block;margin-top:24px;font-style:normal;color:var(--muted);font-size:16px}
+@media (max-width:980px){.free,.plans,.plan.one,.word{grid-template-columns:1fr}.word{gap:20px}}
+@media (max-width:560px){.plan .price small{display:block;margin-top:12px;line-height:1.3}}
+
+/* ---------- the team: six services ---------- */
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.5vw,22px)}
+.tm{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line-soft);overflow:hidden;transition:border-color .5s}
+.tm-media{position:relative;aspect-ratio:16/11;overflow:hidden;background:var(--orange)}
+.tm:nth-child(even) .tm-media{background:var(--line)}
+.tm-media img{position:absolute;left:12%;top:15%;width:84%;height:auto;transform:rotate(-3deg);transform-origin:50% 60%;box-shadow:0 26px 44px -20px rgba(0,0,0,.65);transition:transform .8s var(--ease)}
+.tm:nth-child(even) .tm-media img{left:5%;transform:rotate(3deg)}
+.tm-body{display:flex;flex-direction:column;flex:1;padding:clamp(22px,2vw,32px)}
+.tm-body .top{display:flex;justify-content:space-between;align-items:center;color:var(--muted)}
+.tm h3{margin:26px 0 12px;font-weight:900;font-variation-settings:"wdth" 118;font-size:clamp(26px,2.25vw,36px);line-height:.98;letter-spacing:-.025em;text-transform:uppercase}
+.tm p{margin:0 0 24px;color:var(--muted);font-size:16px}
+.tm ul{list-style:none;margin:auto 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.tm li{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:7px 10px;border:1px solid var(--line);color:var(--muted)}
+.care{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:clamp(14px,1.5vw,22px);padding:clamp(26px,3vw,48px);border:1px solid var(--line-soft);background:var(--surface)}
+.care h3{margin:0;font-weight:900;font-variation-settings:"wdth" 118;font-size:clamp(28px,3.2vw,52px);line-height:.95;letter-spacing:-.03em;text-transform:uppercase}
+.care p{margin:0;color:var(--muted);max-width:520px;justify-self:end}
+@media (hover:hover){.tm:hover{border-color:var(--orange)}.tm:hover .tm-media img,.tm:nth-child(even):hover .tm-media img{transform:rotate(0) scale(1.04)}}
+.sec-head.wide{grid-template-columns:1.6fr 1fr}
+@media (max-width:980px){.sec-head.wide{grid-template-columns:1fr}}
+.hero h1.h1-team{font-size:clamp(52px,10vw,146px)}
+@media (max-width:720px){.hero h1.h1-team{font-size:11.3vw}}
+@media (max-width:1100px){.team-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:720px){.team-grid,.care{grid-template-columns:1fr}.care{gap:18px}.care p{justify-self:start}}
 
 /* ---------- work (horizontal pin) ---------- */
 .work{background:var(--bg-2)}
@@ -372,6 +423,7 @@ html.lenis,html.lenis body{height:auto}
     <a class="brand" href="#top" aria-label="Kaizen — home"><svg viewBox="-1 -1 347.25 67.38" aria-hidden="true"><path class="t" fill="#fff" d="M165.25 15.62 L166.38 16.38 L196.00 16.50 L196.12 17.25 L181.00 32.38 L181.62 32.88 L197.00 32.62 L216.38 14.00 L218.00 5.50 L217.38 4.88 L168.38 4.88 L167.12 6.00Z"/><path class="t" fill="#fff" d="M143.25 4.88 L141.88 5.75 L136.62 32.50 L137.38 33.38 L150.00 33.25 L151.38 30.00 L156.00 5.50 L155.25 4.88Z"/><path class="t" fill="#fff" d="M6.25 33.88 L7.25 34.50 L36.88 34.25 L38.62 31.25 L66.50 6.88 L67.50 5.12 L51.38 5.25 L21.25 31.88 L20.62 30.25 L25.50 5.38 L24.88 4.88 L12.12 5.12Z"/><path class="t" fill="#fff" d="M286.50 5.38 L281.75 27.88 L281.62 31.88 L294.12 31.75 L295.00 31.12 L296.00 28.38 L298.88 31.75 L313.38 31.25 L298.00 5.12 L288.00 4.75Z"/><path class="t" fill="#fff" d="M228.50 5.38 L223.12 31.38 L224.12 32.50 L264.62 32.00 L265.50 30.38 L264.88 29.38 L238.00 29.25 L237.62 28.12 L239.75 17.38 L241.25 16.12 L271.25 16.12 L272.00 15.50 L273.88 6.38 L273.25 4.88 L230.38 4.75Z"/><path class="t" fill="#fff" d="M109.00 5.50 L107.12 4.75 L94.88 5.25 L77.75 31.38 L77.12 33.62 L90.12 33.50 L99.00 19.38 L99.88 20.38 L102.88 33.25 L115.25 33.38 L115.50 31.50Z"/><path class="b" fill="#fff" d="M16.38 50.62 L2.88 50.75 L0.12 65.00 L13.62 65.12 L16.38 53.12Z"/><path class="b" fill="#fff" d="M123.50 65.00 L120.12 50.12 L119.25 49.50 L66.88 49.75 L64.88 51.38 L57.25 63.25 L55.88 62.50 L48.25 50.50 L33.38 50.12 L32.75 50.75 L40.75 63.50 L42.62 65.38 L70.62 65.38 L79.12 52.38 L106.00 52.38 L107.25 53.38 L110.00 65.25Z"/><path class="b" fill="#fff" d="M133.50 49.62 L130.38 65.00 L144.12 65.25 L147.12 49.62Z"/><path class="b" fill="#fff" d="M154.50 64.25 L155.00 65.38 L206.75 65.38 L208.38 60.88 L209.38 54.75 L208.88 53.88 L177.25 54.00 L176.75 53.12 L179.50 50.38 L179.62 48.88 L164.75 49.00 L162.38 50.25 L156.75 55.75Z"/><path class="b" fill="#fff" d="M216.62 64.00 L217.12 65.38 L262.62 65.38 L263.38 64.75 L265.38 55.12 L264.88 54.25 L233.12 54.25 L232.62 52.88 L233.50 49.12 L233.00 48.50 L220.50 48.50 L219.62 49.25Z"/><path class="b" fill="#fff" d="M291.00 48.00 L277.88 48.50 L274.62 63.50 L275.00 65.38 L288.38 65.00 L291.38 50.00Z"/><path class="b" fill="#fff" d="M333.00 47.75 L308.88 47.75 L308.38 48.50 L318.25 65.12 L329.25 65.38 L330.12 64.75Z"/><path class="a" fill="#e8590c" d="M336.25 0.00 L323.25 8.75 L326.75 10.25 L323.00 30.12 L323.38 31.38 L336.25 31.38 L337.25 29.12 L340.12 13.88 L341.12 12.62 L343.75 13.25 L345.25 12.88 L341.50 7.38 L341.50 5.25 L339.62 4.38Z"/></svg></a>
     <nav aria-label="Primary"><ul>
       <li><a href="#services">Services</a></li>
+      <li><a href="#pricing">Pricing</a></li>
       <li><a href="#work">Work</a></li>
       <li><a href="#process">Process</a></li>
       <li><a href="#about">About</a></li>
@@ -383,10 +435,11 @@ html.lenis,html.lenis body{height:auto}
 </header>
 <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
   <a class="big" href="#services"><span>01</span>Services</a>
-  <a class="big" href="#work"><span>02</span>Work</a>
-  <a class="big" href="#process"><span>03</span>Process</a>
-  <a class="big" href="#about"><span>04</span>About</a>
-  <a class="big" href="white-label/"><span>05</span>For agencies</a>
+  <a class="big" href="#free"><span>02</span>Free check</a>
+  <a class="big" href="#pricing"><span>03</span>Pricing</a>
+  <a class="big" href="#work"><span>04</span>Work</a>
+  <a class="big" href="#about"><span>05</span>About</a>
+  <a class="big" href="white-label/"><span>06</span>For agencies</a>
   <a class="btn btn-primary" href="https://calendly.com/kaizen-agency/discovery-call-with-vince" target="_blank" rel="noopener">Book a discovery call <span class="arr">↗</span></a>
 </div>
 
@@ -399,17 +452,17 @@ html.lenis,html.lenis body{height:auto}
       </video>
     </div>
     <div class="wrap">
-      <div class="eyebrow mono" data-hero-fade>Web &amp; automation studio · Est. Philippines</div>
-      <h1 aria-label="Built sharp. Improved forever.">
-        <span class="line" aria-hidden="true" data-split>Built sharp<span class="slash">/</span></span>
-        <span class="line" aria-hidden="true" data-split>Improved</span>
-        <span class="line" aria-hidden="true" data-split>forever<span class="slash">.</span></span>
+      <div class="eyebrow mono" data-hero-fade>Digital marketing team</div>
+      <h1 class="h1-team" aria-label="Your entire marketing team.">
+        <span class="line" aria-hidden="true" data-split>Your entire</span>
+        <span class="line" aria-hidden="true" data-split>marketing</span>
+        <span class="line" aria-hidden="true" data-split>team<span class="slash">.</span></span>
       </h1>
       <div class="hero-bottom">
-        <p data-hero-fade>Kaizen designs, builds and <strong>keeps improving</strong> websites and automations for founders and service businesses — one sharp release at a time.</p>
+        <p data-hero-fade>Ads, SEO, email, automation, websites and reporting for founders and service businesses. <strong>You run the business. We run the marketing.</strong></p>
         <div class="hero-ctas" data-hero-fade>
           <span class="magnet"><a class="btn btn-primary" href="https://calendly.com/kaizen-agency/discovery-call-with-vince" target="_blank" rel="noopener" data-cursor="BOOK">Book a discovery call <span class="arr">↗</span></a></span>
-          <span class="magnet"><a class="btn btn-ghost" href="#work">See the work</a></span>
+          <span class="magnet"><a class="btn btn-ghost" href="#free">Get one thing fixed, free</a></span>
         </div>
       </div>
     </div>
@@ -419,8 +472,8 @@ html.lenis,html.lenis body{height:auto}
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
-      <span>Websites <i></i> <em class="out" style="font-style:normal">Automation</em> <i></i> Brand systems <i></i> <em class="out" style="font-style:normal">Always improving</em> <i></i></span>
-      <span>Websites <i></i> <em class="out" style="font-style:normal">Automation</em> <i></i> Brand systems <i></i> <em class="out" style="font-style:normal">Always improving</em> <i></i></span>
+      <span>Paid social <i></i> <em class="out" style="font-style:normal">SEO</em> <i></i> Email <i></i> <em class="out" style="font-style:normal">Automation</em> <i></i> Websites <i></i> <em class="out" style="font-style:normal">Reporting</em> <i></i></span>
+      <span>Paid social <i></i> <em class="out" style="font-style:normal">SEO</em> <i></i> Email <i></i> <em class="out" style="font-style:normal">Automation</em> <i></i> Websites <i></i> <em class="out" style="font-style:normal">Reporting</em> <i></i></span>
     </div>
   </div>
 
@@ -428,8 +481,8 @@ html.lenis,html.lenis body{height:auto}
     <div class="manifesto-bg" data-parallax="0.18" aria-hidden="true"></div>
     <div class="manifesto-jp jp" data-parallax="-0.12" aria-hidden="true">改善</div>
     <div class="wrap">
-      <span class="eyebrow mono">The name</span>
-      <p class="manifesto-text" data-words>Kaizen is the Japanese practice of <span class="hl">continuous improvement.</span> We don't hand over a site and disappear. We launch fast, measure what matters, then <span class="hl">make it better</span> — every week, on purpose.</p>
+      <span class="eyebrow mono">Why Kaizen</span>
+      <p class="manifesto-text" data-words>Marketing is <span class="hl">a whole team's job.</span> Right now, it might be just you. Kaizen is Japanese for continuous improvement: we take the work on, measure what matters, then <span class="hl">make it better</span> every week, on purpose.</p>
       <div class="manifesto-sign">
         <div><span class="mono">改 · Kai</span><b>Change</b></div>
         <div><span class="mono">善 · Zen</span><b>For the better</b></div>
@@ -440,39 +493,101 @@ html.lenis,html.lenis body{height:auto}
 
   <section class="sec" id="services" aria-label="Services">
     <div class="wrap">
-      <div class="sec-head">
-        <h2 data-reveal-lines><span class="reveal-line"><span>What we</span></span><span class="reveal-line"><span class="o">build</span></span></h2>
-        <p data-fade>Three disciplines, one loop. Everything we make is designed to be measured and improved after launch — not frozen on day one.</p>
+      <div class="sec-head wide">
+        <h2 data-reveal-lines><span class="reveal-line"><span>One team</span></span><span class="reveal-line"><span class="o">for all of it</span></span></h2>
+        <p data-fade>Six services that work better together. Take the whole lot, or start with the one you need most and add the rest when you're ready.</p>
       </div>
-      <div class="services-list">
-        <article class="svc">
-          <div class="svc-body">
-            <div class="top"><span class="num">01</span><span class="mono">Design · Build</span></div>
-            <h3>Websites that work as hard as you do</h3>
-            <p>Custom-designed marketing sites, portfolios and Shopify storefronts. Fast, accessible, responsive, and built so you can keep growing them.</p>
-            <ul><li>UX &amp; UI design</li><li>Custom &amp; Shopify builds</li><li>SEO foundations</li><li>Motion</li></ul>
+      <div class="team-grid">
+        <article class="tm" data-fade>
+          <div class="tm-media" aria-hidden="true"><img src="assets/svc-ads.webp" alt="" width="1190" height="868" loading="lazy"></div>
+          <div class="tm-body">
+            <div class="top"><span class="num">01</span><span class="mono">Advertise</span></div>
+            <h3>Paid social</h3>
+            <p>Lead and sales campaigns you can measure, from setup and creative through to testing, all run from your own ad accounts.</p>
+            <ul><li>Meta Ads</li><li>Creative testing</li><li>Pixel &amp; events</li></ul>
           </div>
-          <div class="svc-media"><img src="assets/web-800.webp" srcset="assets/web-800.webp 800w, assets/web.webp 1600w" sizes="(max-width:980px) 100vw, 50vw" alt="" loading="lazy" data-inner-parallax></div>
         </article>
-        <article class="svc">
-          <div class="svc-body">
-            <div class="top"><span class="num">02</span><span class="mono">Automate</span></div>
-            <h3>Automations that give you hours back</h3>
-            <p>Booking, lead capture, follow-ups, reporting and AI-assisted workflows wired between the tools you already use — so the busywork runs itself.</p>
-            <ul><li>Workflow automation</li><li>AI assistants</li><li>CRM &amp; booking</li><li>Integrations</li></ul>
+        <article class="tm" data-fade>
+          <div class="tm-media" aria-hidden="true"><img src="assets/svc-seo.webp" alt="" width="1190" height="868" loading="lazy"></div>
+          <div class="tm-body">
+            <div class="top"><span class="num">02</span><span class="mono">Get found</span></div>
+            <h3>SEO &amp; local search</h3>
+            <p>Technical and on-page SEO, plus your citations and Google Business Profile, so people looking for what you do can find you.</p>
+            <ul><li>On-page</li><li>Technical</li><li>Google Business Profile</li></ul>
           </div>
-          <div class="svc-media"><img src="assets/auto-800.webp" srcset="assets/auto-800.webp 800w, assets/auto.webp 1600w" sizes="(max-width:980px) 100vw, 50vw" alt="" loading="lazy" data-inner-parallax></div>
         </article>
-        <article class="svc">
-          <div class="svc-body">
-            <div class="top"><span class="num">03</span><span class="mono">Improve</span></div>
-            <h3>Continuous improvement, every month</h3>
-            <p>An ongoing care plan: speed, conversion and content tweaks shipped in small, measurable steps. The Kaizen part of Kaizen.</p>
-            <ul><li>Conversion tuning</li><li>Performance</li><li>Content updates</li><li>Monthly reports</li></ul>
+        <article class="tm" data-fade>
+          <div class="tm-media" aria-hidden="true"><img src="assets/svc-mail.webp" alt="" width="1190" height="868" loading="lazy"></div>
+          <div class="tm-body">
+            <div class="top"><span class="num">03</span><span class="mono">Stay in touch</span></div>
+            <h3>Email &amp; content</h3>
+            <p>Email sequences, newsletters and outreach, with a content calendar that stays full.</p>
+            <ul><li>Sequences</li><li>Newsletters</li><li>Outreach</li></ul>
           </div>
-          <div class="svc-media"><img src="assets/steps-800.webp" srcset="assets/steps-800.webp 800w, assets/steps.webp 1600w" sizes="(max-width:980px) 100vw, 50vw" alt="" loading="lazy" data-inner-parallax></div>
+        </article>
+        <article class="tm" data-fade>
+          <div class="tm-media" aria-hidden="true"><img src="assets/svc-auto.webp" alt="" width="1190" height="868" loading="lazy"></div>
+          <div class="tm-body">
+            <div class="top"><span class="num">04</span><span class="mono">Automate</span></div>
+            <h3>Automation &amp; AI</h3>
+            <p>Booking, lead capture and follow-ups wired between the tools you already use, so the busywork runs itself.</p>
+            <ul><li>AI assistants</li><li>CRM &amp; booking</li><li>Integrations</li></ul>
+          </div>
+        </article>
+        <article class="tm" data-fade>
+          <div class="tm-media" aria-hidden="true"><img src="assets/svc-web.webp" alt="" width="1190" height="868" loading="lazy"></div>
+          <div class="tm-body">
+            <div class="top"><span class="num">05</span><span class="mono">Build</span></div>
+            <h3>Websites &amp; stores</h3>
+            <p>Custom sites, landing pages and Shopify stores. Fast, mobile-first and built so you can keep growing them.</p>
+            <ul><li>UX &amp; UI design</li><li>Custom &amp; Shopify</li><li>Landing pages</li></ul>
+          </div>
+        </article>
+        <article class="tm" data-fade>
+          <div class="tm-media" aria-hidden="true"><img src="assets/svc-rep.webp" alt="" width="1190" height="868" loading="lazy"></div>
+          <div class="tm-body">
+            <div class="top"><span class="num">06</span><span class="mono">Measure</span></div>
+            <h3>Reporting</h3>
+            <p>GA4 and live dashboards, plus a plain-English summary each month, so you know what is working.</p>
+            <ul><li>GA4</li><li>Looker Studio</li><li>Monthly summary</li></ul>
+          </div>
         </article>
       </div>
+      <div class="care" data-fade>
+        <h3>Then we keep <span class="o">improving it.</span></h3>
+        <p>An ongoing monthly plan: speed, conversion and content tweaks shipped in small, measurable steps. The Kaizen part of Kaizen.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="free" aria-label="Free enquiry check" style="padding-top:0">
+    <div class="wrap">
+      <div class="free" data-fade>
+        <div class="free-main">
+          <h2>One fix. Free.</h2>
+          <p>We'll try to reach your business like a customer would, then fix one thing that gets in the way.</p>
+          <a class="btn btn-primary" href="https://calendly.com/kaizen-agency/discovery-call-with-vince" target="_blank" rel="noopener">Get my free check <span class="arr">↗</span></a>
+          <p class="limit">We take on two free projects a month.</p>
+        </div>
+        <div class="free-side">
+          <div><h3>What you get</h3><ul><li>One thing fixed, with up to 3 hours of work</li><li>A one-page list of what to fix next</li><li>All of it yours to keep, with nothing to sign</li></ul></div>
+          <div><h3>What's the catch?</h3><p>We hope you'll like the work enough to hire us each month. If not, keep it. You owe nothing.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="pricing" aria-label="Monthly plans" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head wide">
+        <h2 data-reveal-lines><span class="reveal-line"><span>Monthly</span></span><span class="reveal-line"><span class="o">plans</span></span></h2>
+        <p data-fade>Marketing done properly, at a price that stays sensible. Try the free check first if you'd like to see how we work.</p>
+      </div>
+      <div class="plans">
+        <div class="plan" data-fade><h3>Starter</h3><p class="for">For new local businesses with a small budget.</p><p class="price">$199 <small>a month, plus $150 setup</small></p><ul><li>Google Business Profile upkeep</li><li>Review requests and replies</li><li>Business listing fixes</li><li>One small website edit and a short report</li></ul><p class="terms">3 hours a month. 3-month minimum.</p></div>
+        <div class="plan" data-fade><h3>Growth</h3><p class="for">For businesses ready to bring in more enquiries.</p><p class="price">$450 <small>a month</small></p><ul><li>A one-page website, built in the first month</li><li>Call and form tracking</li><li>Google profile and review upkeep</li><li>One site change, one email and a report each month</li></ul><p class="terms">About 6 hours a month after the build. 6-month minimum, first 2 months upfront. The site is yours after 6 payments. Domain and hosting are separate.</p></div>
+      </div>
+      <p class="plans-note" data-fade>Need ads, a bigger website or an automation? We'll quote it separately. Sites with 5 to 8 pages start from $1,800. All prices are in US dollars.</p>
     </div>
   </section>
 
@@ -482,7 +597,7 @@ html.lenis,html.lenis body{height:auto}
         <div class="wrap">
           <div class="work-head">
             <div>
-              <span class="eyebrow mono">Selected work</span>
+              <span class="eyebrow mono">Selected work · Websites</span>
               <h2 data-reveal-lines><span class="reveal-line"><span>Live <span class="o">&amp;</span> shipping</span></span></h2>
             </div>
             <div class="work-progress" aria-hidden="true"><i></i></div>
@@ -506,7 +621,7 @@ html.lenis,html.lenis body{height:auto}
           </a>
 
           <div class="case-end">
-            <p>Your site could be <span class="o">next</span> on this wall.</p>
+            <p>Your business could be <span class="o">next.</span></p>
             <span class="magnet"><a class="btn btn-primary" href="https://calendly.com/kaizen-agency/discovery-call-with-vince" target="_blank" rel="noopener" data-cursor="BOOK">Start a project <span class="arr">↗</span></a></span>
           </div>
         </div>
@@ -518,13 +633,13 @@ html.lenis,html.lenis body{height:auto}
     <div class="wrap">
       <div class="sec-head">
         <h2 data-reveal-lines><span class="reveal-line"><span>The</span></span><span class="reveal-line"><span class="o">loop</span></span></h2>
-        <p data-fade>Four steps, then repeat. Small releases beat big redesigns — each cycle makes the site a little faster, clearer and better at converting.</p>
+        <p data-fade>Four steps, then repeat. Small releases beat big relaunches: each cycle makes your marketing a little faster, clearer and better at converting.</p>
       </div>
       <div class="process-grid">
         <svg class="process-path" viewBox="0 0 100 2" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="1" x2="100" y2="1" stroke="#e8590c" stroke-width="2" vector-effect="non-scaling-stroke" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/></svg>
         <div class="step"><span class="dot"></span><span class="num">01</span><h3>Discover</h3><p>A call to understand the business, the audience and what “better” should mean in numbers.</p><span class="jp">調査</span></div>
-        <div class="step"><span class="dot"></span><span class="num">02</span><h3>Design</h3><p>Structure, copy and visual direction, reviewed together before a line of production code.</p><span class="jp">設計</span></div>
-        <div class="step"><span class="dot"></span><span class="num">03</span><h3>Build</h3><p>Fast, responsive builds with the automations wired in. Launched, tested and handed over clean.</p><span class="jp">構築</span></div>
+        <div class="step"><span class="dot"></span><span class="num">02</span><h3>Plan</h3><p>Channels, message and creative direction, agreed with you before anything goes live.</p><span class="jp">計画</span></div>
+        <div class="step"><span class="dot"></span><span class="num">03</span><h3>Launch</h3><p>Ads, pages, emails and automations built, tested and put live with the tracking in place.</p><span class="jp">実行</span></div>
         <div class="step"><span class="dot"></span><span class="num">04</span><h3>Improve</h3><p>Measure, tweak, ship. Then go round again. This is where most agencies stop — and where we start.</p><span class="jp">改善</span></div>
       </div>
       <div class="loop-note mono" data-fade>
@@ -548,15 +663,22 @@ html.lenis,html.lenis body{height:auto}
 
   <section class="sec" aria-label="How we work">
     <div class="wrap">
-      <div class="sec-head">
-        <h2 data-reveal-lines><span class="reveal-line"><span>How we</span></span><span class="reveal-line"><span class="o">work</span></span></h2>
-        <p data-fade>Small studio, senior attention. You talk directly to the person designing and building your project.</p>
+      <div class="sec-head wide">
+        <h2 data-reveal-lines><span class="reveal-line"><span>We work</span></span><span class="reveal-line"><span class="o">with you</span></span></h2>
+        <p data-fade>Small studio, senior attention. You tell us what the business needs, and we take the marketing from there.</p>
       </div>
       <div class="principles">
-        <div class="pr" data-fade><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 30 30 4M14 4h16v16"/></svg><h3>Direct line</h3><p>No account managers or hand-offs. One point of contact from first call to every future release.</p></div>
+        <div class="pr" data-fade><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 30 30 4M14 4h16v16"/></svg><h3>Direct line</h3><p>One point of contact for all six services, from the first call to every future release. No account managers in between.</p></div>
         <div class="pr" data-fade><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4" y="4" width="26" height="26"/><path d="M4 22h8l4-8 4 12 4-6h6"/></svg><h3>Measured, not guessed</h3><p>Every change is tied to something we can watch — speed, enquiries, bookings, sales.</p></div>
-        <div class="pr" data-fade><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="17" cy="17" r="13"/><path d="M17 8v9l6 4"/></svg><h3>Built across time zones</h3><p>Based in the Philippines, working with clients in the US and Ireland — progress lands while you sleep.</p></div>
+        <div class="pr" data-fade><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="17" cy="17" r="13"/><path d="M17 8v9l6 4"/></svg><h3>Fits around your day</h3><p>We've worked with clients in the US and Ireland. Calls happen at a time that suits you, and every Friday you hear what's done and what's next.</p></div>
       </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-label="A word from Vincent" style="padding-top:0">
+    <div class="wrap word" data-fade>
+      <span class="eyebrow mono">From Vincent</span>
+      <blockquote>Let me do one small project for you first, free, and see how we get on. If you're happy, we carry on, and I can help with more, such as content. If you're not, tell me why, and there's no pressure to continue. I plan the work and check it myself. I want your business to do well, and not only because that helps me too.<cite>Vincent Benlot, Kaizen</cite></blockquote>
     </div>
   </section>
 
@@ -566,7 +688,7 @@ html.lenis,html.lenis body{height:auto}
         <div class="agency-copy">
           <span class="eyebrow mono">For agencies · White-label</span>
           <h2 data-reveal-lines><span class="reveal-line"><span>Run an agency?</span></span><span class="reveal-line"><span class="o">We'll stay behind the glass.</span></span></h2>
-          <p data-fade>Kaizen is also the white-label team behind digital marketing agencies. We deliver websites, paid social, SEO, automation and reporting under your brand, and your client never knows we're there.</p>
+          <p data-fade>Kaizen is also the white-label team behind digital marketing agencies. We deliver websites, paid social, SEO, automation and reporting under your brand, and your client never knows we're there. Hand us one stuck client job and we'll finish it, free.</p>
           <span class="btn btn-ghost" data-fade>See the white-label offer <span class="arr">→</span></span>
         </div>
         <div class="agency-media" aria-hidden="true"><img src="assets/white-label-800.webp" srcset="assets/white-label-800.webp 800w, assets/white-label.webp 1344w" sizes="(max-width:980px) 100vw, 50vw" alt="" loading="lazy" data-inner-parallax></div>
@@ -579,7 +701,7 @@ html.lenis,html.lenis body{height:auto}
     <div class="wrap">
       <span class="eyebrow mono">Next step</span>
       <h2 data-reveal-lines><span class="line"><span>Let's make</span></span><span class="line"><span>it <span class="o">better.</span></span></span></h2>
-      <p data-fade>Book a free 30-minute discovery call. We'll look at what you have, what's slowing you down, and what to improve first.</p>
+      <p data-fade>Book a free 30-minute call and ask about the free check. We'll look at your marketing as it stands, what's slowing you down, and what to improve first.</p>
       <span class="magnet"><a class="btn btn-primary" href="https://calendly.com/kaizen-agency/discovery-call-with-vince" target="_blank" rel="noopener" data-cursor="BOOK">Book a discovery call <span class="arr">↗</span></a></span>
     </div>
   </section>
@@ -590,11 +712,11 @@ html.lenis,html.lenis body{height:auto}
     <div class="foot-top">
       <div>
         <span class="mono o">改善 · Kaizen</span>
-        <p>Websites and automations, built sharp and improved forever.</p>
+        <p>Your entire digital marketing team. Built sharp, improved forever.</p>
       </div>
       <div>
         <h4 class="mono">Studio</h4>
-        <ul><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#process">Process</a></li><li><a href="#about">About</a></li><li><a href="white-label/">For agencies</a></li></ul>
+        <ul><li><a href="#services">Services</a></li><li><a href="#free">Free check</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#work">Work</a></li><li><a href="#process">Process</a></li><li><a href="#about">About</a></li><li><a href="white-label/">For agencies</a></li></ul>
       </div>
       <div>
         <h4 class="mono">Elsewhere</h4>
